@@ -1,0 +1,27 @@
+{
+  "name": "young-idea-system",
+  "version": "0.1.0",
+  "description": "Obsidian Skills for turning saved X posts, articles, YouTube notes, and memos into business ideas.",
+  "author": {
+    "name": "AI駆動塾"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Young Idea System",
+    "shortDescription": "Obsidian素材から事業アイデアを出すSkills集",
+    "longDescription": "X投稿、記事、YouTubeメモ、文字起こし、雑メモをObsidianに入れて、Codexに「何か事業アイデアない？」と聞くだけで、素材に紐づいた事業案、投稿案、note案、MVP案を作るためのSkills集です。",
+    "developerName": "AI駆動塾",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Knowledge Work"
+    ],
+    "defaultPrompt": [
+      "このObsidian vaultから何か事業アイデアない？",
+      "InboxのX投稿や記事を整理して",
+      "この事業アイデアをX投稿とnote案にして"
+    ],
+    "brandColor": "#2563EB"
+  }
+}
